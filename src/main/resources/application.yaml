@@ -1,0 +1,18 @@
+spring:
+  application:
+    name: aegirxCare-finances
+
+server:
+  port: ${PORT:8080}
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info
+
+springdoc:
+  api-docs:
+    path: /api/finances/v3/api-docs
+  swagger-ui:
+    path: /api/finances/swagger-ui.html
